@@ -2,3 +2,5 @@
 .RData
 .Rproj.user/
 *.Rproj
+adam/*.rds
+adam/*.xpt
